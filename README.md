@@ -1,44 +1,54 @@
 # HANS TECH
 
-## <span style="color:#008000">Welcome to my repository!</span> 🚀
+### Welcome to my GitHub 🚀
 
-### <h3>Description</h3>
+I build custom Linux systems, WhatsApp bots, and web apps for clients. No formal training — I learned by shipping real projects and fixing what broke.
 
-This is the portfolio of HANS TECH, where I showcase my projects and skills in web development.
+---
 
-### <h3>Technologies used</h3>
+### 🛠 Skills
 
-<ul>
-  <li>HTML5</li>
-  <li>CSS3</li>
-  <li>JavaScript</li>
-  <li>React</li>
-  <li>NodeJs</li>
-</ul>
+**Languages & Frameworks**
 
+- JavaScript, Node.js, React
+- HTML5, CSS3
 
+**Linux & Systems**
 
-### <h3>Contact</h3>
+- Building custom Linux distros from scratch (LFS/BLFS-based)
+- Package management systems (Arch repo integration, dependency resolution)
+- System-level scripting and automation
 
-<ul>
-  <li>WhatsApp: <a href="([Https://Youtube.com/HansTech0](Https://wa.me/+237696900612))">Hans Tech</a></li>
-  <li>YouTube: <a href="(Https://Youtube.com/HansTech0)">Hans Tech</a></li>
-  <li>Telegram Channel: <a href="(Https://t.me/HansTech0)">Hans Tech</a></li>
-  <li>Telegram Contact: <a href="(link unavailable)">Hans Tech</a></li>
-</ul>
+**Other**
 
+- WhatsApp bot development (Baileys-based multi-device bots)
+- Session pairing servers
+- Client web development (frontend + backend)
 
+---
 
-### <h3>Author</h3>
+### 📂 Featured Projects
 
-<a href="#">HANS TECH</a>
+- **[Seven OS](https://github.com/HaroldMth/seven-os)** — custom Linux distribution built on LFS/Arch
+- **[Sven](https://github.com/HaroldMth/sven)** — custom package manager for Seven OS
+- **HANS BYTE MD** — multi-feature WhatsApp bot built on Baileys
+- **HANS-MD-PAIR** — WhatsApp session pairing server
 
-### <h3>Acknowledgments</h3>
+*(some repos private / in progress)*
 
-Thanks to everyone who has helped and inspired me in my projects! 🙏
+---
 
+### 📞 Contact
 
-<!---
-HaroldMth/HaroldMth is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- WhatsApp: [Hans Tech](https://wa.me/23768260772)
+- Telegram: [@harold_mth](https://t.me/harold_mth)
+- Telegram Channel: [Hans Tech](https://t.me/HansTech0)
+- YouTube: [Hans Tech](https://youtube.com/HansTech0)
+
+---
+
+### 🙏 Acknowledgments
+
+Thanks to everyone who's helped and inspired me along the way — you know who you are.
+
+HANS TECH
