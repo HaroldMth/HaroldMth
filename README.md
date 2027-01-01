@@ -1,54 +1,26 @@
 # HANS TECH
 
-### Welcome to my GitHub 🚀
+I'm Harold, aka Hans Tech. I build Linux tools, AI agents and bots — usually learn a thing by building it and fixing what breaks. Johannesburg, South Africa.
 
-I build custom Linux systems, WhatsApp bots, and web apps for clients. No formal training — I learned by shipping real projects and fixing what broke.
+## What I'm working on
 
----
+- **[HARVIS](https://github.com/HaroldMth/harvis)** — a local AI agent for the Linux desktop. Talk to it from the terminal, by voice or on Telegram; it runs shell commands, reads the screen, clicks, browses the web and writes code.
+- **[HARVIS Mobile](https://github.com/HaroldMth/harvis-mobile)** — the Android companion app (Flutter): chat with the agent, files, terminal, desktop controls, remote control and themes.
+- **[HANS BYTE V2](https://github.com/HaroldMth/HANS_BYTE_V2)** — WhatsApp bot built on Baileys v5, with plugins and web session pairing.
+- **[HANS-MD-PAIR](https://github.com/HaroldMth/HANS-MD-PAIR)** — session pairing server for WhatsApp bots.
+- **[Sven](https://github.com/HaroldMth/sven)** — package manager for Seven OS, a custom LFS/Arch-based Linux distro I maintain privately.
 
-### 🛠 Skills
+## Toolbox
 
-**Languages & Frameworks**
+- **Languages:** Python, Dart/Flutter, JavaScript/Node, a little Kotlin
+- **Linux:** Arch/CachyOS, KDE Plasma on Wayland, systemd, Bash/Fish
+- **Bots:** Baileys (WhatsApp), Telegram, session pairing services
 
-- JavaScript, Node.js, React
-- HTML5, CSS3
-
-**Linux & Systems**
-
-- Building custom Linux distros from scratch (LFS/BLFS-based)
-- Package management systems (Arch repo integration, dependency resolution)
-- System-level scripting and automation
-
-**Other**
-
-- WhatsApp bot development (Baileys-based multi-device bots)
-- Session pairing servers
-- Client web development (frontend + backend)
-
----
-
-### 📂 Featured Projects
-
-- **[Seven OS](https://github.com/HaroldMth/seven-os)** — custom Linux distribution built on LFS/Arch
-- **[Sven](https://github.com/HaroldMth/sven)** — custom package manager for Seven OS
-- **HANS BYTE MD** — multi-feature WhatsApp bot built on Baileys
-- **HANS-MD-PAIR** — WhatsApp session pairing server
-
-*(some repos private / in progress)*
-
----
-
-### 📞 Contact
+## Contact
 
 - WhatsApp: [Hans Tech](https://wa.me/23768260772)
 - Telegram: [@harold_mth](https://t.me/harold_mth)
 - Telegram Channel: [Hans Tech](https://t.me/HansTech0)
 - YouTube: [Hans Tech](https://youtube.com/HansTech0)
 
----
-
-### 🙏 Acknowledgments
-
 Thanks to everyone who's helped and inspired me along the way — you know who you are.
-
-HANS TECH
